@@ -61,7 +61,7 @@ Uses automatically generated partial annotations together with a small fully ann
 
 ### Prior-aware Neural Network for Partially-Supervised Multi-Organ Segmentation
 
-**Paper:** https://arxiv.org/pdf/1904.06346
+**Paper:** https://arxiv.org/pdf/1904.06346  
 **Unofficial Code:** https://github.com/Kalwing/PaNN
 
 Introduces anatomical priors to learn multi-organ segmentation from datasets where only some organs are labeled.
@@ -96,7 +96,7 @@ Explores semantic segmentation using only a very small number of annotated pixel
 
 ### Efficient End-to-End Learning for Cell Segmentation with Machine Generated Incomplete Annotations
 
-**Paper:** https://www.biorxiv.org/content/biorxiv/early/2022/07/03/2022.07.03.498609.full.pdf
+**Paper:** https://www.biorxiv.org/content/biorxiv/early/2022/07/03/2022.07.03.498609.full.pdf  
 **Code:** https://github.com/jiyuuchc/lacss
 
 Presents a cell segmentation framework trained with machine-generated incomplete annotations.
@@ -115,7 +115,7 @@ Uses recursive training to improve pathology nuclei segmentation from incomplete
 
 ### Methods for the Frugal Labeler: Multi-class Semantic Segmentation on Heterogeneous Labels
 
-**Paper:** https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0263656
+**Paper:** https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0263656  
 **Code:** https://github.com/Heterogeneous-Semantic-Segmentation/Utilities-for-The-Frugal-Labeler
 
 Addresses multi-class semantic segmentation when datasets use different or heterogeneous label definitions.
